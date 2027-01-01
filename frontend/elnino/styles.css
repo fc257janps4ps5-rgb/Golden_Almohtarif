@@ -318,5 +318,8 @@ h1 {
   white-space: normal;
   direction: rtl;
 }
+.project-logo {
+  filter: none !important;
+}
 
 
